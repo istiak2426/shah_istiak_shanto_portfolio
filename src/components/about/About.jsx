@@ -1,11 +1,11 @@
 import React from "react";
 import ME from "../../assets/about_me_3.jpg";
-import { FiShield, FiUsers } from "react-icons/fi";
+import { FiDatabase, FiUsers } from "react-icons/fi";
 import { VscFolderLibrary } from "react-icons/vsc";
 import { useLanguage } from "../../context/LanguageContext";
 import './about.css'
 
-const icons = [FiShield, VscFolderLibrary, FiUsers];
+const icons = [FiDatabase, VscFolderLibrary, FiUsers];
 
 const About = () => {
   const { t } = useLanguage();
@@ -23,7 +23,7 @@ const About = () => {
         <div className="about__content">
           <div className="about__cards">
             {t.about.cards.map((card, index) => {
-              const Icon = icons[index] || FiShield;
+              const Icon = icons[index] || FiDatabase;
               return (
                 <article className="about__card" key={card.title}>
                   <Icon className="about__icon" aria-hidden="true" />

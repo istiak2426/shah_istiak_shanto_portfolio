@@ -3,7 +3,7 @@ import { FiCheck, FiCopy, FiDownload } from 'react-icons/fi';
 import { useLanguage } from '../../context/LanguageContext';
 import './recruiterBrief.css';
 
-const CV_PATH = '/assets/aistudio/Shah_Istiak_Shanto_8ec15529.pdf';
+const CV_PATH = '/assets/aistudio/Shah_Istiak_Shanto_Data_Reporting_CV_9607bbdd.pdf';
 const EMAIL = 'istiak2426@gmail.com';
 const PHONE = '+8801748008483';
 
@@ -52,7 +52,7 @@ const RecruiterBrief = () => {
           <div className="hr-brief__actions">
             <a
               href={CV_PATH}
-              download="Shah_Istiak_Shanto.pdf"
+              download="Shah_Istiak_Shanto_Data_Reporting_CV.pdf"
               className="btn btn-primary"
             >
               <FiDownload aria-hidden="true" />

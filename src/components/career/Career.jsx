@@ -3,7 +3,7 @@ import "./career.css";
 import { BsBriefcaseFill, BsFillBookFill, BsLightningChargeFill } from "react-icons/bs";
 import { useLanguage } from "../../context/LanguageContext";
 
-const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_8ec15529.pdf";
+const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_Data_Reporting_CV_9607bbdd.pdf";
 
 const Career = () => {
   const { t } = useLanguage();
@@ -34,6 +34,11 @@ const Career = () => {
               </ul>
             </article>
           ))}
+
+          <div className="career__additional">
+            <h4>{t.career.additionalHeading}</h4>
+            <p>{t.career.additionalText}</p>
+          </div>
         </div>
 
         <div className="career__side">
@@ -56,7 +61,7 @@ const Career = () => {
             </h3>
             <p className="text-light">{t.career.quickNote}</p>
             <div className="career__actions">
-              <a href={CV_PATH} download="Shah_Istiak_Shanto.pdf" className="btn btn-primary">
+              <a href={CV_PATH} download="Shah_Istiak_Shanto_Data_Reporting_CV.pdf" className="btn btn-primary">
                 {t.career.downloadCv}
               </a>
               <a href="#contact" className="btn">

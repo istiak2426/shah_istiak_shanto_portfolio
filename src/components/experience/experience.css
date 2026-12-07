@@ -1,16 +1,22 @@
 .experience__container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 1.5rem;
 }
 
 .experience__card {
+  grid-column: span 2;
   background: var(--color-surface);
   padding: 1.65rem 1.75rem;
   border-radius: 1.15rem;
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-sm);
   transition: var(--transition);
+}
+
+.experience__card:nth-child(4),
+.experience__card:nth-child(5) {
+  grid-column: span 3;
 }
 
 .experience__card:hover {
@@ -55,6 +61,16 @@
   .experience__container {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .experience__card,
+  .experience__card:nth-child(4),
+  .experience__card:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .experience__card:last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
 }
 
 @media screen and (max-width: 640px) {
@@ -62,7 +78,11 @@
     grid-template-columns: 1fr;
   }
 
-  .experience__card {
+  .experience__card,
+  .experience__card:nth-child(4),
+  .experience__card:nth-child(5),
+  .experience__card:last-child:nth-child(odd) {
+    grid-column: span 1;
     padding: 1.35rem 1.25rem;
   }
 }

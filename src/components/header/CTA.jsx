@@ -1,19 +1,19 @@
 import React from "react";
 import { useLanguage } from "../../context/LanguageContext";
 
-const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_8ec15529.pdf";
+const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_Data_Reporting_CV_9607bbdd.pdf";
 
 const CTA = () => {
   const { t } = useLanguage();
 
   return (
     <div className="cta">
-      <a href="#security-labs" className="btn btn-primary">
+      <a href="#portfolio" className="btn btn-primary">
         {t.hero.ctaProjects}
       </a>
       <a
         href={CV_PATH}
-        download="Shah_Istiak_Shanto.pdf"
+        download="Shah_Istiak_Shanto_Data_Reporting_CV.pdf"
         className="btn"
       >
         {t.hero.ctaCv}
