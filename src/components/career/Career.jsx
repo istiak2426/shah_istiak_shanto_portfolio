@@ -61,7 +61,7 @@ const Career = () => {
             </h3>
             <p className="text-light">{t.career.quickNote}</p>
             <div className="career__actions">
-              <a href={CV_PATH} download="Shah_Istiak_Shanto_Data_Reporting_CV.pdf" className="btn btn-primary">
+              <a href={CV_PATH} download="Shah_Istiak_Shanto_Data_Reporting_Resume.pdf" className="btn btn-primary">
                 {t.career.downloadCv}
               </a>
               <a href="#contact" className="btn">

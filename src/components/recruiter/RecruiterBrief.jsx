@@ -52,7 +52,7 @@ const RecruiterBrief = () => {
           <div className="hr-brief__actions">
             <a
               href={CV_PATH}
-              download="Shah_Istiak_Shanto_Data_Reporting_CV.pdf"
+              download="Shah_Istiak_Shanto_Data_Reporting_Resume.pdf"
               className="btn btn-primary"
             >
               <FiDownload aria-hidden="true" />

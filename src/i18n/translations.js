@@ -17,7 +17,7 @@ export const translations = {
       lead:
         'IT professional with 5+ years of experience in enterprise application support and software development (C#, Python, SQL, REST APIs). Builds SQL reports, optimizes queries for reporting performance, and automates recurring data transformation tasks with Python. Experienced in data validation and in investigating production data issues with business and infrastructure teams.',
       ctaProjects: 'View Projects',
-      ctaCv: 'Download CV',
+      ctaCv: 'Download Resume',
       ctaTalk: "Let's Talk",
       copyEmail: 'Copy Email',
       copied: 'Copied!',
@@ -132,7 +132,7 @@ export const translations = {
       quickHeading: 'Quick Hiring Actions',
       quickNote:
         'Based in Dhaka, Bangladesh · Ready for technical interviews for Data Warehouse, SQL Reporting, and ETL Automation roles.',
-      downloadCv: 'Download CV',
+      downloadCv: 'Download Resume',
       scheduleContact: "Let's Talk",
       jobs: [
         {
@@ -288,7 +288,7 @@ export const translations = {
       lead:
         'এন্টারপ্রাইজ অ্যাপ্লিকেশন সাপোর্ট এবং সফটওয়্যার ডেভেলপমেন্টে (C#, Python, SQL, REST APIs) ৫+ বছরের অভিজ্ঞতাসম্পন্ন আইটি পেশাদার। SQL রিপোর্ট তৈরি, রিপোর্টিং পারফরম্যান্সের জন্য কুয়েরি অপটিমাইজেশন এবং Python-এর মাধ্যমে নিয়মিত ডেটা ট্রান্সফরমেশন অটোমেশন করে থাকি। ডেটা ভ্যালিডেশন ও প্রোডাকশন ডেটা সমস্যা সমাধানে বিজনেস ও ইনফ্রাস্ট্রাকচার টিমের সাথে সমন্বয়ে অভিজ্ঞ।',
       ctaProjects: 'প্রজেক্ট দেখুন',
-      ctaCv: 'সিভি ডাউনলোড করুন',
+      ctaCv: 'রিজিউমি ডাউনলোড করুন',
       ctaTalk: 'কথা বলুন',
       copyEmail: 'ইমেইল কপি করুন',
       copied: 'কপি হয়েছে!',
@@ -403,7 +403,7 @@ export const translations = {
       quickHeading: 'দ্রুত নিয়োগ অ্যাকশন',
       quickNote:
         'ঢাকা, বাংলাদেশে অবস্থানরত · Data Warehouse, SQL Reporting এবং ETL Automation পদের ইন্টারভিউয়ের জন্য প্রস্তুত।',
-      downloadCv: 'সিভি ডাউনলোড করুন',
+      downloadCv: 'রিজিউমি ডাউনলোড করুন',
       scheduleContact: 'কথা বলুন',
       jobs: [
         {
