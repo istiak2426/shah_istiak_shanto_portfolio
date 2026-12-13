@@ -1,7 +1,7 @@
 import React from "react";
 import { useLanguage } from "../../context/LanguageContext";
 
-const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_Data_Reporting_CV_9607bbdd.pdf";
+const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_7ca50946.pdf";
 
 const CTA = () => {
   const { t } = useLanguage();
@@ -13,7 +13,7 @@ const CTA = () => {
       </a>
       <a
         href={CV_PATH}
-        download="Shah_Istiak_Shanto_Data_Reporting_Resume.pdf"
+        download="Shah_Istiak_Shanto_Resume.pdf"
         className="btn"
       >
         {t.hero.ctaCv}

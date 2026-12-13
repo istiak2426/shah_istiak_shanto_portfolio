@@ -3,7 +3,7 @@ import "./career.css";
 import { BsBriefcaseFill, BsFillBookFill, BsLightningChargeFill } from "react-icons/bs";
 import { useLanguage } from "../../context/LanguageContext";
 
-const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_Data_Reporting_CV_9607bbdd.pdf";
+const CV_PATH = "/assets/aistudio/Shah_Istiak_Shanto_7ca50946.pdf";
 
 const Career = () => {
   const { t } = useLanguage();
@@ -36,8 +36,16 @@ const Career = () => {
           ))}
 
           <div className="career__additional">
-            <h4>{t.career.additionalHeading}</h4>
-            <p>{t.career.additionalText}</p>
+            <h4>{t.career.problemsHeading}</h4>
+            <ul className="career__problems">
+              {t.career.solvedProblems.map((item) => (
+                <li key={item.problem}>
+                  <strong>{item.problem}</strong>
+                  <span aria-hidden="true"> → </span>
+                  <span>{item.solution}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
 
@@ -61,7 +69,7 @@ const Career = () => {
             </h3>
             <p className="text-light">{t.career.quickNote}</p>
             <div className="career__actions">
-              <a href={CV_PATH} download="Shah_Istiak_Shanto_Data_Reporting_Resume.pdf" className="btn btn-primary">
+              <a href={CV_PATH} download="Shah_Istiak_Shanto_Resume.pdf" className="btn btn-primary">
                 {t.career.downloadCv}
               </a>
               <a href="#contact" className="btn">

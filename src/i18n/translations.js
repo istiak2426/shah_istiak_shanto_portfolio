@@ -1,60 +1,60 @@
 export const translations = {
   en: {
-    pageTitle: 'Shah Istiak Shanto | Data Reporting, SQL & ETL Automation',
+    pageTitle: 'Shah Istiak Shanto | Data, SQL Reporting & Automation',
     brand: 'Shah Istiak Shanto',
     nav: {
       projects: 'Projects',
       experience: 'Experience',
-      stack: 'Skills',
+      stack: 'Toolkit',
       reviews: 'Reviews',
       about: 'Profile',
       cta: "Let's Talk",
     },
     hero: {
-      role: 'Data Reporting · SQL · ETL Automation',
+      role: 'Data, SQL Reporting & Automation · Enterprise Support',
       location: 'Dhaka, Bangladesh',
       name: 'Shah Istiak Shanto',
       lead:
-        'IT professional with 5+ years of experience in enterprise application support and software development (C#, Python, SQL, REST APIs). Builds SQL reports, optimizes queries for reporting performance, and automates recurring data transformation tasks with Python. Experienced in data validation and in investigating production data issues with business and infrastructure teams.',
+        "I find what's slowing business down, and fix it. Sitting between editorial, business, and infrastructure teams, I turn slow reports, repeated manual work, and broken production data into clear, working fixes.",
       ctaProjects: 'View Projects',
       ctaCv: 'Download Resume',
       ctaTalk: "Let's Talk",
       copyEmail: 'Copy Email',
       copied: 'Copied!',
-      imageAlt: 'Shah Istiak Shanto — Data Reporting, SQL & ETL Automation',
+      imageAlt: 'Shah Istiak Shanto — Data, SQL Reporting & Automation',
       metrics: [
         { value: '5+ Years', label: 'Enterprise Support & Software Dev' },
-        { value: 'SQL & ETL', label: 'Reporting, Tuning & Python Workflows' },
-        { value: '3 Flagship', label: 'Live Production Web Systems' },
+        { value: 'SQL & Python', label: 'Reporting Speed & ETL Automation' },
+        { value: '3 Systems', label: 'Live Production Web Apps Built' },
         { value: '400,000+', label: 'Enterprise Tablets Supported' },
       ],
     },
     hrBrief: {
-      eyebrow: 'Executive Hiring Summary',
-      heading: 'Why Data & Reporting Teams Hire Me',
+      eyebrow: 'How I Work',
+      heading: "I Find What's Slowing Business Down, and Fix It",
       pillars: [
         {
           index: '01.',
-          title: 'SQL Reporting & Query Optimization',
+          title: 'I listen for the pain.',
           description:
-            'Builds accurate SQL reports and optimizes queries for reporting performance across SQL Server and MariaDB, supporting business-critical reporting at Prothom Alo and bdnews24.com.',
+            'I sit between editorial, business and infrastructure teams, and learn what is actually broken before I touch any code.',
         },
         {
           index: '02.',
-          title: 'Python ETL & Workflow Automation',
+          title: 'I translate.',
           description:
-            'Automates recurring data transformation tasks with Python and integrates REST APIs to replace manual reporting steps with dependable, repeatable pipelines.',
+            'I explain technical findings to non-technical stakeholders in plain language, so decisions get made faster.',
         },
         {
           index: '03.',
-          title: 'Data Validation & Production Reliability',
+          title: 'I map problems to solutions.',
           description:
-            '5+ years validating data, investigating production data issues with business and infrastructure teams, documenting root causes, and communicating findings clearly to stakeholders.',
+            'Slow reports, repeated manual work, broken data: I turn each one into a clear, working fix.',
         },
       ],
-      targetLabel: 'Target Roles',
+      targetLabel: 'Core Focus',
       targetRoles:
-        'Data Warehouse & Reporting · SQL / Reporting Analyst · ETL Automation Engineer',
+        'SQL Reporting & Query Optimization · Python Data Automation · Enterprise Application Support',
       availabilityLabel: 'Location & Availability',
       availability: 'Dhaka, Bangladesh · Available for Onsite, Hybrid & Remote',
       copyEmail: 'Copy Email',
@@ -62,7 +62,7 @@ export const translations = {
       copied: 'Copied',
     },
     portfolio: {
-      eyebrow: 'Production Engineering Proof',
+      eyebrow: 'Live Work',
       heading: 'Top 3 Production Systems',
       preview: 'Preview',
       liveDemo: 'Live Demo',
@@ -71,47 +71,69 @@ export const translations = {
       items: [
         {
           id: 1,
-          category: 'Factory ERP · Reporting & Inventory',
+          category: 'Factory ERP · Operations & Reporting',
           images:
             '/assets/aistudio/screencapture-indigodenim-vercel-app-2026-11-23-13_02_49__1__cff04f6a.png',
           title: 'Indigo Denim — Factory ERP',
           summary:
-            'Unified factory platform covering production tracking, raw material inventory, sales, payroll, financial reporting, role-based access, and PDF invoicing.',
+            'Replaced fragmented spreadsheets with a unified role-based factory ERP covering production tracking, raw material stock, payroll, and financial reporting.',
           github: 'https://github.com/istiak2426/indigo.git',
           demo: 'https://indigodenim.vercel.app',
         },
         {
           id: 2,
-          category: 'Digital Publishing · Web App',
+          category: 'Digital Publishing · Editorial Speed',
           images:
             '/assets/aistudio/screencapture-doinikobhimot-vercel-app-bn-2026-11-23-13_04_36_8f0c3db3.png',
           title: 'Doinik Obhimot — Editorial Platform',
           summary:
-            'Bilingual digital publishing platform built for daily editorial workflows, structured content delivery, and reliable high-speed reading.',
+            'Streamlined daily newsroom publishing workflows with structured content delivery and fast bilingual reading across desktop and mobile.',
           github: 'https://github.com/istiak2426/doinikovimot',
           demo: 'https://doinikobhimot.vercel.app/',
         },
         {
           id: 3,
-          category: 'E-Commerce · Data-Driven Storefront',
+          category: 'E-Commerce · Catalog & Validation',
           images:
             '/assets/aistudio/screencapture-exploreelectronics-vercel-app-2026-11-23-13_03_13_9764ba25.png',
-          title: 'Explore Electronics — E-Commerce',
+          title: 'Explore Electronics — Storefront',
           summary:
-            'Smart appliance storefront featuring structured catalog filtering, product specifications, data validation, and a fast shopping bag flow.',
+            'Solved slow appliance browsing with structured catalog filtering, validated product specifications, and a responsive shopping bag flow.',
           github: 'https://github.com/istiak2426/Explore-Electronics.git',
           demo: 'https://exploreelectronics.vercel.app/',
         },
       ],
     },
     career: {
-      eyebrow: 'Work History',
-      heading: 'Experience & Education',
+      eyebrow: 'Track Record',
+      heading: "Problems Solved, Experience & Education",
+      problemsHeading: "Problems I've Solved",
+      solvedProblems: [
+        {
+          problem: 'Slow, unreliable reports',
+          solution: 'Rebuilt SQL reports and optimized queries to improve reporting performance.',
+        },
+        {
+          problem: 'Repetitive manual data work',
+          solution: 'Automated recurring data transformation with Python.',
+        },
+        {
+          problem: 'Production data issues',
+          solution:
+            'Validated data and worked with business and infrastructure teams to restore reliable service.',
+        },
+        {
+          problem: 'Editorial teams needing tools that work',
+          solution: 'Integrated REST APIs and built features for a high-traffic news platform.',
+        },
+        {
+          problem: 'A national project at massive scale',
+          solution:
+            'Supported deployment and troubleshooting of software on 400,000+ tablets (Jonoshumari 2022).',
+        },
+      ],
       workHeading: 'Work Experience',
       educationHeading: 'Education',
-      additionalHeading: 'Additional Learning',
-      additionalText:
-        'Self-study projects in SIEM detection (Elastic/Wazuh), Python-based alert enrichment, OIDC identity labs and LLM-assisted triage. No certifications claimed at this time.',
       educationList: [
         {
           title: 'B.Sc. in Computer Science & Engineering',
@@ -123,15 +145,10 @@ export const translations = {
           school: 'Bangladesh Navy College, Dhaka',
           period: '2012–2014 | GPA: 4.80/5.00',
         },
-        {
-          title: 'Secondary School Certificate',
-          school: 'Monipur School & College, Dhaka',
-          period: '2002–2011 | GPA: 4.69/5.00',
-        },
       ],
       quickHeading: 'Quick Hiring Actions',
       quickNote:
-        'Based in Dhaka, Bangladesh · Ready for technical interviews for Data Warehouse, SQL Reporting, and ETL Automation roles.',
+        'Based in Dhaka, Bangladesh · Ready to discuss how I can clear reporting bottlenecks, automate manual workflows, and keep production systems reliable.',
       downloadCv: 'Download Resume',
       scheduleContact: "Let's Talk",
       jobs: [
@@ -140,11 +157,7 @@ export const translations = {
           company: 'Prothom Alo',
           period: 'Mar 2024 – Present',
           points: [
-            'Build SQL reports and optimize queries to improve reporting performance.',
-            'Automate recurring data transformation tasks with Python.',
-            'Validate data and investigate production data issues, coordinating with infrastructure and business teams to restore reliable service.',
-            'Provide technical support for business-critical applications; manage application access and user permissions.',
-            'Document issues and communicate technical findings to stakeholders.',
+            'SQL reporting, Python automation, application support, access management, and clear documentation for stakeholders.',
           ],
         },
         {
@@ -152,9 +165,7 @@ export const translations = {
           company: 'bdnews24.com',
           period: 'Jun 2022 – Feb 2024',
           points: [
-            'Optimized database queries and investigated application and database behaviour to resolve production issues.',
-            'Integrated REST APIs for editorial workflows on a high-traffic digital news platform.',
-            'Developed and maintained platform and editorial tool features.',
+            'Query optimization, production issue investigation, and REST API integration for editorial workflows.',
           ],
         },
         {
@@ -162,44 +173,36 @@ export const translations = {
           company: 'Walton Digi-Tech Industries Ltd.',
           period: 'Jan 2022 – Jun 2022',
           points: [
-            'Supported deployment and troubleshooting of enterprise software on 400,000+ tablets for the Jonoshumari 2022 project.',
-            'Helped resolve installation and performance issues across the deployed device fleet.',
+            'Enterprise software deployment and troubleshooting across a 400,000+ device fleet.',
           ],
         },
       ],
     },
     experience: {
-      eyebrow: 'Core Capabilities',
-      heading: 'Skills & Technical Domains',
+      eyebrow: 'Toolkit',
+      heading: 'Technical Toolkit',
       groups: [
         {
           index: '01.',
-          title: 'Data & Reporting',
+          title: 'Data',
           items:
-            'SQL Server, MariaDB, SQL reporting, query optimization, ETL workflows, data validation, data transformation',
+            'SQL Server, MariaDB, SQL reporting, query optimization, ETL, data validation',
         },
         {
           index: '02.',
           title: 'Automation & Software',
-          items: 'Python, C#, JavaScript, ASP.NET, REST APIs, Node.js, Git',
+          items: 'Python, C#, JavaScript, ASP.NET, Node.js, REST APIs, Git',
         },
         {
           index: '03.',
-          title: 'Applications & Systems',
+          title: 'Systems',
           items:
-            'Enterprise application support, production issue investigation, Windows, Windows Server, Ubuntu/Linux, large-scale device deployment',
+            'Windows Server, Linux, enterprise application support, user access management',
         },
         {
           index: '04.',
-          title: 'Access & Documentation',
-          items:
-            'User access and permission management, Active Directory basics, technical documentation, stakeholder communication',
-        },
-        {
-          index: '05.',
           title: 'Learning',
-          items:
-            'Security log analysis (Elastic/Wazuh), OAuth/OIDC, LLM-assisted workflows',
+          items: 'Elastic/Wazuh log analysis, OAuth/OIDC, LLM-assisted workflows',
         },
       ],
     },
@@ -234,12 +237,12 @@ export const translations = {
       heading: 'About Me',
       imageAlt: 'Shah Istiak Shanto portrait',
       cards: [
-        { title: 'Target Focus', value: 'Data & Reporting' },
+        { title: 'Approach', value: 'Listen, Translate, Fix' },
         { title: 'Experience', value: '5+ Years Hands-on' },
         { title: 'Current Role', value: 'Prothom Alo' },
       ],
       summary:
-        'IT professional with 5+ years of experience in enterprise application support and software development (C#, Python, SQL, REST APIs). Builds SQL reports, optimizes queries for reporting performance, and automates recurring data transformation tasks with Python. Experienced in data validation and in investigating production data issues with business and infrastructure teams. Seeking a Data Warehouse and Reporting role where SQL, ETL and automation experience can support accurate, timely reporting.',
+        "I find what's slowing business down, and fix it. Across Prothom Alo, bdnews24.com, and Walton Digi-Tech, I have sat between editorial, business, and infrastructure teams to turn slow SQL reports, repeated manual data work, and broken production systems into clear, working fixes explained in plain language.",
       cta: "Let's Talk",
     },
     contact: {
@@ -253,7 +256,7 @@ export const translations = {
       copiedAction: 'Copied!',
       namePlaceholder: 'Your Full Name / Company',
       emailPlaceholder: 'Your Work Email',
-      messagePlaceholder: 'Data / reporting role, team, or interview details...',
+      messagePlaceholder: 'Role, bottleneck to solve, or interview details...',
       submitIdle: 'Send Message',
       submitBusy: 'Sending...',
       successMsg: 'Message sent successfully!',
@@ -263,7 +266,7 @@ export const translations = {
       home: 'Home',
       projects: 'Projects',
       experience: 'Experience',
-      stack: 'Skills',
+      stack: 'Toolkit',
       testimonials: 'Testimonials',
       about: 'Profile',
       contact: 'Contact',
@@ -271,61 +274,61 @@ export const translations = {
     },
   },
   bn: {
-    pageTitle: 'শাহ ইসতিয়াক শান্ত | ডেটা রিপোর্টিং, SQL ও ETL অটোমেশন',
+    pageTitle: 'শাহ ইসতিয়াক শান্ত | ডেটা, SQL রিপোর্টিং ও অটোমেশন',
     brand: 'শাহ ইসতিয়াক শান্ত',
     nav: {
       projects: 'প্রজেক্ট',
       experience: 'অভিজ্ঞতা',
-      stack: 'দক্ষতা',
+      stack: 'টুলকিট',
       reviews: 'রিভিউ',
       about: 'প্রোফাইল',
       cta: 'কথা বলুন',
     },
     hero: {
-      role: 'ডেটা রিপোর্টিং · SQL · ETL অটোমেশন',
+      role: 'ডেটা, SQL রিপোর্টিং ও অটোমেশন · এন্টারপ্রাইজ সাপোর্ট',
       location: 'ঢাকা, বাংলাদেশ',
       name: 'শাহ ইসতিয়াক শান্ত',
       lead:
-        'এন্টারপ্রাইজ অ্যাপ্লিকেশন সাপোর্ট এবং সফটওয়্যার ডেভেলপমেন্টে (C#, Python, SQL, REST APIs) ৫+ বছরের অভিজ্ঞতাসম্পন্ন আইটি পেশাদার। SQL রিপোর্ট তৈরি, রিপোর্টিং পারফরম্যান্সের জন্য কুয়েরি অপটিমাইজেশন এবং Python-এর মাধ্যমে নিয়মিত ডেটা ট্রান্সফরমেশন অটোমেশন করে থাকি। ডেটা ভ্যালিডেশন ও প্রোডাকশন ডেটা সমস্যা সমাধানে বিজনেস ও ইনফ্রাস্ট্রাকচার টিমের সাথে সমন্বয়ে অভিজ্ঞ।',
+        'ব্যবসায়িক কাজে যা ধীরগতি বা বাধা তৈরি করে, আমি তা খুঁজে বের করে সমাধান করি। এডিটোরিয়াল, বিজনেস এবং ইনফ্রাস্ট্রাকচার টিমের মাঝে থেকে ধীর রিপোর্ট, পুনরাবৃত্ত ম্যানুয়াল কাজ এবং প্রোডাকশন ডেটার সমস্যাকে স্পষ্ট ও কার্যকর সমাধানে রূপ দিই।',
       ctaProjects: 'প্রজেক্ট দেখুন',
       ctaCv: 'রিজিউমি ডাউনলোড করুন',
       ctaTalk: 'কথা বলুন',
       copyEmail: 'ইমেইল কপি করুন',
       copied: 'কপি হয়েছে!',
-      imageAlt: 'শাহ ইসতিয়াক শান্ত — ডেটা রিপোর্টিং, SQL ও ETL অটোমেশন',
+      imageAlt: 'শাহ ইসতিয়াক শান্ত — ডেটা, SQL রিপোর্টিং ও অটোমেশন',
       metrics: [
         { value: '৫+ বছর', label: 'এন্টারপ্রাইজ সাপোর্ট ও সফটওয়্যার ডেভ' },
-        { value: 'SQL ও ETL', label: 'রিপোর্টিং, টিউনিং ও Python অটোমেশন' },
-        { value: '৩টি প্রধান', label: 'লাইভ প্রোডাকশন ওয়েব সিস্টেম' },
+        { value: 'SQL ও Python', label: 'রিপোর্টিং গতি ও ETL অটোমেশন' },
+        { value: '৩টি সিস্টেম', label: 'লাইভ প্রোডাকশন ওয়েব অ্যাপ' },
         { value: '৪,০০,০০০+', label: 'এন্টারপ্রাইজ ট্যাবলেট সাপোর্ট' },
       ],
     },
     hrBrief: {
-      eyebrow: 'নিয়োগকারীদের জন্য সারসংক্ষেপ',
-      heading: 'কেন ডেটা ও রিপোর্টিং টিম আমাকে বেছে নেবেন',
+      eyebrow: 'আমার কাজের ধরন',
+      heading: 'ব্যবসায়িক কাজে যা বাধা তৈরি করে, তা খুঁজে সমাধান করি',
       pillars: [
         {
           index: '০১.',
-          title: 'SQL রিপোর্টিং ও কুয়েরি অপটিমাইজেশন',
+          title: 'মূল সমস্যা আগে শুনি ও বুঝি',
           description:
-            'প্রথম আলো এবং bdnews24.com-এ SQL Server ও MariaDB-তে নির্ভরযোগ্য SQL রিপোর্ট তৈরি এবং রিপোর্টিং পারফরম্যান্স বাড়াতে কুয়েরি অপটিমাইজেশনের বাস্তব অভিজ্ঞতা।',
+            'কোনো কোডে হাত দেওয়ার আগে এডিটোরিয়াল, বিজনেস এবং ইনফ্রাস্ট্রাকচার টিমের সাথে বসে প্রকৃত সমস্যাটি কী তা ভালোভাবে বুঝে নিই।',
         },
         {
           index: '০২.',
-          title: 'Python ETL ও ওয়ার্কফ্লো অটোমেশন',
+          title: 'সহজ ভাষায় ব্যাখ্যা করি',
           description:
-            'ম্যানুয়াল রিপোর্টিং ধাপ কমিয়ে নির্ভরযোগ্য ও পুনরাবৃত্তিযোগ্য পাইপলাইন তৈরি করতে Python দিয়ে নিয়মিত ডেটা ট্রান্সফরমেশন অটোমেশন এবং REST API ইন্টিগ্রেশন।',
+            'জটিল টেকনিক্যাল বিষয় নন-টেকনিক্যাল স্টেকহোল্ডারদের কাছে সহজ ভাষায় তুলে ধরি, যাতে সিদ্ধান্ত দ্রুত নেওয়া যায়।',
         },
         {
           index: '০৩.',
-          title: 'ডেটা ভ্যালিডেশন ও প্রোডাকশন নির্ভরযোগ্যতা',
+          title: 'সমস্যাকে কার্যকর সমাধানে রূপ দিই',
           description:
-            'ডেটা যাচাই, বিজনেস ও ইনফ্রাস্ট্রাকচার টিমের সাথে সমন্বয়ে প্রোডাকশন ডেটা সমস্যা তদন্ত, ডকুমেন্টেশন এবং স্টেকহোল্ডারদের কাছে স্পষ্টভাবে ফলাফল উপস্থাপনের ৫+ বছরের অভিজ্ঞতা।',
+            'ধীর রিপোর্ট, বারবার করা ম্যানুয়াল কাজ বা ত্রুটিপূর্ণ ডেটা — প্রতিটি সমস্যাকে একটি পরিষ্কার, কার্যকর সমাধানে পরিণত করি।',
         },
       ],
-      targetLabel: 'লক্ষ্য পদসমূহ',
+      targetLabel: 'মূল কাজের ক্ষেত্র',
       targetRoles:
-        'Data Warehouse & Reporting · SQL / Reporting Analyst · ETL Automation Engineer',
+        'SQL রিপোর্টিং ও কুয়েরি অপটিমাইজেশন · Python ডেটা অটোমেশন · এন্টারপ্রাইজ অ্যাপ্লিকেশন সাপোর্ট',
       availabilityLabel: 'অবস্থান ও প্রাপ্যতা',
       availability: 'ঢাকা, বাংলাদেশ · অনসাইট, হাইব্রিড ও রিমোট কাজের জন্য প্রস্তুত',
       copyEmail: 'ইমেইল কপি করুন',
@@ -333,7 +336,7 @@ export const translations = {
       copied: 'কপি হয়েছে',
     },
     portfolio: {
-      eyebrow: 'প্রোডাকশন ইঞ্জিনিয়ারিং প্রমাণ',
+      eyebrow: 'লাইভ কাজ',
       heading: 'শীর্ষ ৩টি প্রোডাকশন সিস্টেম',
       preview: 'প্রিভিউ',
       liveDemo: 'লাইভ ডেমো',
@@ -342,47 +345,70 @@ export const translations = {
       items: [
         {
           id: 1,
-          category: 'ফ্যাক্টরি ERP · রিপোর্টিং ও ইনভেন্টরি',
+          category: 'ফ্যাক্টরি ERP · অপারেশনস ও রিপোর্টিং',
           images:
             '/assets/aistudio/screencapture-indigodenim-vercel-app-2026-11-23-13_02_49__1__cff04f6a.png',
           title: 'Indigo Denim — ফ্যাক্টরি ERP',
           summary:
-            'উৎপাদন ট্র্যাকিং, কাঁচামাল ইনভেন্টরি, সেলস, বেতন, আর্থিক রিপোর্টিং, রোল-ভিত্তিক অ্যাক্সেস এবং PDF ইনভয়েসিংসহ পূর্ণাঙ্গ ফ্যাক্টরি প্ল্যাটফর্ম।',
+            'ছড়িয়ে থাকা স্প্রেডশিটের বদলে উৎপাদন ট্র্যাকিং, কাঁচামাল ইনভেন্টরি, বেতন ও আর্থিক রিপোর্টিংয়ের জন্য রোল-ভিত্তিক সমন্বিত ফ্যাক্টরি ERP।',
           github: 'https://github.com/istiak2426/indigo.git',
           demo: 'https://indigodenim.vercel.app',
         },
         {
           id: 2,
-          category: 'ডিজিটাল পাবলিশিং · ওয়েব অ্যাপ',
+          category: 'ডিজিটাল পাবলিশিং · এডিটোরিয়াল গতি',
           images:
             '/assets/aistudio/screencapture-doinikobhimot-vercel-app-bn-2026-11-23-13_04_36_8f0c3db3.png',
           title: 'দৈনিক অভিমত — এডিটোরিয়াল প্ল্যাটফর্ম',
           summary:
-            'দৈনিক সম্পাদকীয় কার্যক্রম, সুশৃঙ্খল কন্টেন্ট ডেলিভারি এবং দ্রুত পাঠ অভিজ্ঞতার জন্য নির্মিত দ্বিভাষিক ডিজিটাল প্রকাশনা প্ল্যাটফর্ম।',
+            'দৈনিক নিউজরুমের প্রকাশনা প্রক্রিয়া সহজ করতে ডেস্কটপ ও মোবাইলে দ্রুতগতির দ্বিভাষিক ডিজিটাল সংবাদ প্ল্যাটফর্ম।',
           github: 'https://github.com/istiak2426/doinikovimot',
           demo: 'https://doinikobhimot.vercel.app/',
         },
         {
           id: 3,
-          category: 'ই-কমার্স · ডেটা-ভিত্তিক স্টোরফ্রন্ট',
+          category: 'ই-কমার্স · ক্যাটালগ ও ভ্যালিডেশন',
           images:
             '/assets/aistudio/screencapture-exploreelectronics-vercel-app-2026-11-23-13_03_13_9764ba25.png',
-          title: 'Explore Electronics — ই-কমার্স',
+          title: 'Explore Electronics — স্টোরফ্রন্ট',
           summary:
-            'ক্যাটালগ ফিল্টারিং, পণ্যের স্পেসিফিকেশন, ডেটা ভ্যালিডেশন এবং দ্রুত শপিং ব্যাগসহ স্মার্ট হোম অ্যাপ্লায়েন্স স্টোরফ্রন্ট।',
+            'ধীরগতির পণ্য খোঁজার সমস্যা সমাধানে স্ট্রাকচার্ড ক্যাটালগ ফিল্টারিং, পণ্যের তথ্য যাচাই এবং রেসপনসিভ শপিং ব্যাগ ফ্লো।',
           github: 'https://github.com/istiak2426/Explore-Electronics.git',
           demo: 'https://exploreelectronics.vercel.app/',
         },
       ],
     },
     career: {
-      eyebrow: 'কর্মজীবনের ইতিহাস',
-      heading: 'অভিজ্ঞতা ও শিক্ষা',
+      eyebrow: 'কর্মজীবন ও সমাধান',
+      heading: 'সমাধানকৃত সমস্যা, অভিজ্ঞতা ও শিক্ষা',
+      problemsHeading: 'যে সমস্যাগুলো সমাধান করেছি',
+      solvedProblems: [
+        {
+          problem: 'ধীর ও অনির্ভরযোগ্য রিপোর্ট',
+          solution: 'রিপোর্টিং পারফরম্যান্স বাড়াতে SQL রিপোর্ট পুনর্নির্মাণ ও কুয়েরি অপটিমাইজ করেছি।',
+        },
+        {
+          problem: 'পুনরাবৃত্ত ম্যানুয়াল ডেটার কাজ',
+          solution: 'Python দিয়ে নিয়মিত ডেটা ট্রান্সফরমেশন কাজ অটোমেট করেছি।',
+        },
+        {
+          problem: 'প্রোডাকশন ডেটা সমস্যা',
+          solution:
+            'ডেটা যাচাই করে বিজনেস ও ইনফ্রাস্ট্রাকচার টিমের সাথে সমন্বয়ে নির্ভরযোগ্য সেবা ফিরিয়ে এনেছি।',
+        },
+        {
+          problem: 'এডিটোরিয়াল টিমের কার্যকর টুলসের প্রয়োজন',
+          solution:
+            'হাই-ট্রাফিক নিউজ প্ল্যাটফর্মের জন্য REST API ইন্টিগ্রেট ও নতুন ফিচার তৈরি করেছি।',
+        },
+        {
+          problem: 'বৃহৎ পরিসরের জাতীয় প্রকল্প',
+          solution:
+            'জনশুমারি ২০২২ প্রকল্পে ৪,০০,০০০+ ট্যাবলেটে সফটওয়্যার ডিপ্লয়মেন্ট ও ট্রাবলশুটিং সাপোর্ট দিয়েছি।',
+        },
+      ],
       workHeading: 'কর্মঅভিজ্ঞতা',
       educationHeading: 'শিক্ষাগত যোগ্যতা',
-      additionalHeading: 'অতিরিক্ত স্ব-অধ্যয়ন',
-      additionalText:
-        'SIEM ডিটেকশন (Elastic/Wazuh), Python-ভিত্তিক অ্যালার্ট এনরিচমেন্ট, OIDC আইডেন্টিটি ল্যাব এবং LLM-সহায়তাপ্রাপ্ত ট্রায়াজ নিয়ে স্ব-অধ্যয়ন প্রজেক্ট। বর্তমানে কোনো সার্টিফিকেশন দাবি করা হয়নি।',
       educationList: [
         {
           title: 'বি.এসসি. ইন কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং',
@@ -394,15 +420,10 @@ export const translations = {
           school: 'বাংলাদেশ নেভি কলেজ, ঢাকা',
           period: '২০১২–২০১৪ | GPA: ৪.৮০/৫.০০',
         },
-        {
-          title: 'মাধ্যমিক স্কুল সার্টিফিকেট (SSC)',
-          school: 'মনিপুর স্কুল অ্যান্ড কলেজ, ঢাকা',
-          period: '২০০২–২০১১ | GPA: ৪.৬৯/৫.০০',
-        },
       ],
       quickHeading: 'দ্রুত নিয়োগ অ্যাকশন',
       quickNote:
-        'ঢাকা, বাংলাদেশে অবস্থানরত · Data Warehouse, SQL Reporting এবং ETL Automation পদের ইন্টারভিউয়ের জন্য প্রস্তুত।',
+        'ঢাকা, বাংলাদেশে অবস্থানরত · রিপোর্টিংয়ের ধীরগতি কমানো, ম্যানুয়াল কাজ অটোমেশন ও সিস্টেম সচল রাখার ভূমিকায় আলোচনার জন্য প্রস্তুত।',
       downloadCv: 'রিজিউমি ডাউনলোড করুন',
       scheduleContact: 'কথা বলুন',
       jobs: [
@@ -411,11 +432,7 @@ export const translations = {
           company: 'প্রথম আলো',
           period: 'মার্চ ২০২৪ – বর্তমান',
           points: [
-            'রিপোর্টিং পারফরম্যান্স উন্নত করতে SQL রিপোর্ট তৈরি এবং কুয়েরি অপটিমাইজেশন।',
-            'Python-এর মাধ্যমে নিয়মিত ডেটা ট্রান্সফরমেশন কাজ অটোমেশন।',
-            'ডেটা যাচাই, প্রোডাকশন ডেটা সমস্যা তদন্ত এবং নির্ভরযোগ্য সেবা পুনরুদ্ধারে ইনফ্রাস্ট্রাকচার ও বিজনেস টিমের সাথে সমন্বয়।',
-            'ব্যবসায়িক-গুরুত্বপূর্ণ অ্যাপ্লিকেশনের টেকনিক্যাল সাপোর্ট প্রদান এবং অ্যাপ্লিকেশন অ্যাক্সেস ও ইউজার পারমিশন পরিচালনা।',
-            'সমস্যা নথিভুক্তকরণ এবং সংশ্লিষ্ট স্টেকহোল্ডারদের কাছে টেকনিক্যাল ফলাফল উপস্থাপন।',
+            'SQL রিপোর্টিং, Python অটোমেশন, অ্যাপ্লিকেশন সাপোর্ট, অ্যাক্সেস ম্যানেজমেন্ট এবং স্টেকহোল্ডারদের জন্য স্পষ্ট ডকুমেন্টেশন।',
           ],
         },
         {
@@ -423,9 +440,7 @@ export const translations = {
           company: 'bdnews24.com',
           period: 'জুন ২০২২ – ফেব্রুয়ারি ২০২৪',
           points: [
-            'প্রোডাকশন সমস্যা সমাধানে ডেটাবেস কুয়েরি অপটিমাইজেশন এবং অ্যাপ্লিকেশন ও ডেটাবেস আচরণ তদন্ত।',
-            'হাই-ট্রাফিক ডিজিটাল নিউজ প্ল্যাটফর্মে এডিটোরিয়াল ওয়ার্কফ্লোর জন্য REST API ইন্টিগ্রেশন।',
-            'প্ল্যাটফর্ম ও এডিটোরিয়াল টুলসের ফিচার উন্নয়ন ও রক্ষণাবেক্ষণ।',
+            'কুয়েরি অপটিমাইজেশন, প্রোডাকশন সমস্যা তদন্ত এবং এডিটোরিয়াল ওয়ার্কফ্লোর জন্য REST API ইন্টিগ্রেশন।',
           ],
         },
         {
@@ -433,44 +448,37 @@ export const translations = {
           company: 'ওয়ালটন ডিজি-টেক ইন্ডাস্ট্রিজ লিমিটেড',
           period: 'জানুয়ারি ২০২২ – জুন ২০২২',
           points: [
-            'জনশুমারি ২০২২ প্রকল্পে ৪,০০,০০০+ ট্যাবলেটে এন্টারপ্রাইজ সফটওয়্যার ডিপ্লয়মেন্ট ও ট্রাবলশুটিং সাপোর্ট।',
-            'ডিপ্লয়েড ডিভাইস ফ্লিটে ইনস্টলেশন ও পারফরম্যান্স সমস্যার সমাধানে সহায়তা।',
+            '৪,০০,০০০+ ডিভাইস ফ্লিটে এন্টারপ্রাইজ সফটওয়্যার ডিপ্লয়মেন্ট ও ট্রাবলশুটিং।',
           ],
         },
       ],
     },
     experience: {
-      eyebrow: 'মূল কারিগরি দক্ষতা',
-      heading: 'দক্ষতা ও ডোমেইন',
+      eyebrow: 'টুলকিট',
+      heading: 'কারিগরি টুলকিট',
       groups: [
         {
           index: '০১.',
-          title: 'ডেটা ও রিপোর্টিং',
+          title: 'ডেটা',
           items:
-            'SQL Server, MariaDB, SQL রিপোর্টিং, কুয়েরি অপটিমাইজেশন, ETL ওয়ার্কফ্লো, ডেটা ভ্যালিডেশন, ডেটা ট্রান্সফরমেশন',
+            'SQL Server, MariaDB, SQL রিপোর্টিং, কুয়েরি অপটিমাইজেশন, ETL, ডেটা ভ্যালিডেশন',
         },
         {
           index: '০২.',
           title: 'অটোমেশন ও সফটওয়্যার',
-          items: 'Python, C#, JavaScript, ASP.NET, REST APIs, Node.js, Git',
+          items: 'Python, C#, JavaScript, ASP.NET, Node.js, REST APIs, Git',
         },
         {
           index: '০৩.',
-          title: 'অ্যাপ্লিকেশন ও সিস্টেমস',
+          title: 'সিস্টেমস',
           items:
-            'এন্টারপ্রাইজ অ্যাপ্লিকেশন সাপোর্ট, প্রোডাকশন সমস্যা তদন্ত, Windows, Windows Server, Ubuntu/Linux, বৃহৎ পরিসরে ডিভাইস ডিপ্লয়মেন্ট',
+            'Windows Server, Linux, এন্টারপ্রাইজ অ্যাপ্লিকেশন সাপোর্ট, ইউজার অ্যাক্সেস ম্যানেজমেন্ট',
         },
         {
           index: '০৪.',
-          title: 'অ্যাক্সেস ও ডকুমেন্টেশন',
-          items:
-            'ইউজার অ্যাক্সেস ও পারমিশন ম্যানেজমেন্ট, Active Directory বেসিকস, টেকনিক্যাল ডকুমেন্টেশন, স্টেকহোল্ডার যোগাযোগ',
-        },
-        {
-          index: '০৫.',
           title: 'চলমান শিক্ষা',
           items:
-            'সিকিউরিটি লগ অ্যানালাইসিস (Elastic/Wazuh), OAuth/OIDC, LLM-সহায়তাপ্রাপ্ত ওয়ার্কফ্লো',
+            'Elastic/Wazuh লগ অ্যানালাইসিস, OAuth/OIDC, LLM-সহায়তাপ্রাপ্ত ওয়ার্কফ্লো',
         },
       ],
     },
@@ -505,12 +513,12 @@ export const translations = {
       heading: 'আমার সম্পর্কে',
       imageAlt: 'শাহ ইসতিয়াক শান্তর প্রতিকৃতি',
       cards: [
-        { title: 'লক্ষ্য ক্ষেত্র', value: 'ডেটা ও রিপোর্টিং' },
+        { title: 'কাজের ধরন', value: 'শোনা, ব্যাখ্যা ও সমাধান' },
         { title: 'অভিজ্ঞতা', value: '৫+ বছরের বাস্তব কাজ' },
         { title: 'বর্তমান কর্মস্থল', value: 'প্রথম আলো' },
       ],
       summary:
-        'এন্টারপ্রাইজ অ্যাপ্লিকেশন সাপোর্ট এবং সফটওয়্যার ডেভেলপমেন্টে (C#, Python, SQL, REST APIs) ৫+ বছরের অভিজ্ঞতাসম্পন্ন আইটি পেশাদার। SQL রিপোর্ট তৈরি, রিপোর্টিং পারফরম্যান্সের জন্য কুয়েরি অপটিমাইজেশন এবং Python দিয়ে নিয়মিত ডেটা ট্রান্সফরমেশন কাজ অটোমেট করে থাকি। ডেটা যাচাই এবং বিজনেস ও ইনফ্রাস্ট্রাকচার টিমের সাথে সমন্বয়ে প্রোডাকশন ডেটা সমস্যা তদন্তে অভিজ্ঞ। নির্ভুল ও সময়মতো রিপোর্টিংয়ের জন্য SQL, ETL ও অটোমেশন দক্ষতা কাজে লাগাতে একটি Data Warehouse এবং Reporting ভূমিকা খুঁজছি।',
+        'ব্যবসায়িক কাজে যা ধীরগতি বা বাধা তৈরি করে, আমি তা খুঁজে বের করে সমাধান করি। প্রথম আলো, bdnews24.com এবং ওয়ালটন ডিজি-টেকে কাজ করার সময় এডিটোরিয়াল, বিজনেস ও ইনফ্রাস্ট্রাকচার টিমের মাঝে থেকে ধীর SQL রিপোর্ট, পুনরাবৃত্ত ম্যানুয়াল ডেটার কাজ এবং প্রোডাকশন সমস্যাকে স্পষ্ট সমাধানে রূপ দিয়েছি।',
       cta: 'কথা বলুন',
     },
     contact: {
@@ -524,7 +532,7 @@ export const translations = {
       copiedAction: 'কপি হয়েছে!',
       namePlaceholder: 'আপনার নাম / প্রতিষ্ঠানের নাম',
       emailPlaceholder: 'আপনার অফিসিয়াল ইমেইল',
-      messagePlaceholder: 'ডেটা / রিপোর্টিং পদ, টিম বা ইন্টারভিউয়ের বিস্তারিত লিখুন...',
+      messagePlaceholder: 'পদ, সমাধানযোগ্য সমস্যা বা ইন্টারভিউয়ের বিস্তারিত লিখুন...',
       submitIdle: 'বার্তা পাঠান',
       submitBusy: 'পাঠানো হচ্ছে...',
       successMsg: 'বার্তা সফলভাবে পাঠানো হয়েছে!',
@@ -534,7 +542,7 @@ export const translations = {
       home: 'হোম',
       projects: 'প্রজেক্ট',
       experience: 'অভিজ্ঞতা',
-      stack: 'দক্ষতা',
+      stack: 'টুলকিট',
       testimonials: 'মতামত',
       about: 'প্রোফাইল',
       contact: 'যোগাযোগ',
