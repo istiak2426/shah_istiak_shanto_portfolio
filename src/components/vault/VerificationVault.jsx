@@ -18,6 +18,7 @@ import {
   clearAccessToken,
   googleSignIn,
   initAuth,
+  isEmbeddedFrame,
   logout,
 } from '../../services/googleDriveAuth';
 import './verificationVault.css';
@@ -85,6 +86,7 @@ const VerificationVault = ({ onBack }) => {
   const [token, setToken] = useState(null);
   const [isLoggingIn, setIsLoggingIn] = useState(false);
   const [authNotice, setAuthNotice] = useState('');
+  const [showOpenNewTab, setShowOpenNewTab] = useState(() => isEmbeddedFrame());
 
   const [driveMode, setDriveMode] = useState('verification');
   const [searchQuery, setSearchQuery] = useState('');
@@ -173,7 +175,25 @@ const VerificationVault = ({ onBack }) => {
       }
     } catch (error) {
       console.error('Google Sign-In error:', error);
-      setAuthNotice(t.vault.authError);
+      const code = error?.code || '';
+      if (code === 'auth/unauthorized-domain') {
+        setAuthNotice(
+          `${t.vault.authErrorUnauthorizedDomain} ${window.location.hostname}`
+        );
+      } else if (code === 'auth/popup-blocked') {
+        setShowOpenNewTab(true);
+        setAuthNotice(t.vault.authErrorPopupBlocked);
+      } else if (
+        code === 'auth/popup-closed-by-user' ||
+        code === 'auth/cancelled-popup-request'
+      ) {
+        setShowOpenNewTab(true);
+        setAuthNotice(t.vault.authErrorPopupClosed);
+      } else if (code === 'auth/operation-not-allowed') {
+        setAuthNotice(t.vault.authErrorDisabled);
+      } else {
+        setAuthNotice(`${t.vault.authError}${code ? ` (${code})` : ''}`);
+      }
     } finally {
       setIsLoggingIn(false);
     }
@@ -360,13 +380,28 @@ const VerificationVault = ({ onBack }) => {
 
             {authNotice && (
               <div className="vault__alert" role="alert">
-                {authNotice}
+                <span>{authNotice}</span>
               </div>
             )}
 
             <div className="vault__gate-action">
               <GoogleSignInButton onClick={handleLogin} disabled={isLoggingIn} />
+              {showOpenNewTab && (
+                <a
+                  href={typeof window !== 'undefined' ? window.location.href : '/vault'}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn vault__newtab-btn"
+                >
+                  <FiExternalLink aria-hidden="true" />
+                  <span>{t.vault.openNewTab}</span>
+                </a>
+              )}
             </div>
+
+            {showOpenNewTab && (
+              <p className="vault__gate-tip">{t.vault.embeddedTip}</p>
+            )}
           </div>
         ) : (
           <div className="vault__workspace">

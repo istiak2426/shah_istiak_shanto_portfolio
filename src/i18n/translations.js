@@ -283,7 +283,18 @@ export const translations = {
       signedOutDesc:
         'Sign in with Google to search your Google Drive (read-only) for personal verification records such as your NID, academic certificates, experience letters, TIN, and resume. Once connected, the assistant checks what is ready, highlights missing items, and gives step-by-step instructions.',
       signedOutScopeNote: 'Read-only Google Drive access · Private to your signed-in session',
+      openNewTab: 'Open Vault in New Tab',
+      embeddedTip:
+        'Embedded preview windows can block Google sign-in pop-ups. If sign-in is blocked, open the vault in a full browser tab.',
       authError: 'Sign-in was cancelled or blocked. Please allow pop-ups and try again.',
+      authErrorUnauthorizedDomain:
+        'This domain is not authorized for Google Sign-In yet. Add this hostname in Firebase Authentication > Settings > Authorized domains:',
+      authErrorPopupBlocked:
+        'Your browser blocked the sign-in pop-up. Allow pop-ups for this site or open the vault in a new browser tab.',
+      authErrorPopupClosed:
+        'The Google sign-in window was closed before finishing. Try again, or open the vault in a new tab if it closed automatically.',
+      authErrorDisabled:
+        'Google Sign-In provider is not enabled yet in Firebase Authentication for this project.',
       signOut: 'Sign out',
       reconnect: 'Reconnect Google',
       refresh: 'Refresh Drive',
@@ -616,7 +627,18 @@ export const translations = {
       signedOutDesc:
         'আপনার Google Drive থেকে NID, শিক্ষাসনদ (BUBT/HSC/SSC), চাকরির অভিজ্ঞতার চিঠি, e-TIN এবং রিজিউমি রিড-অনলি মোডে খুঁজে বের করতে Google দিয়ে সাইন ইন করুন। সিস্টেমটি বুঝে নেবে কী কী ডকুমেন্ট প্রস্তুত আছে, কী বাকি আছে এবং ধাপে ধাপে কী করতে হবে।',
       signedOutScopeNote: 'শুধুমাত্র রিড-অনলি Google Drive অ্যাক্সেস · আপনার সেশনে ব্যক্তিগত থাকবে',
+      openNewTab: 'নতুন ট্যাবে ভল্ট খুলুন',
+      embeddedTip:
+        'এমবেডেড প্রিভিউ উইন্ডো অনেক সময় Google সাইন-ইন পপ-আপ ব্লক করে। সমস্যা হলে পূর্ণ ব্রাউজার ট্যাবে ভল্ট খুলুন।',
       authError: 'সাইন-ইন বাতিল হয়েছে বা পপ-আপ ব্লক হয়েছে। পপ-আপ অনুমতি দিয়ে আবার চেষ্টা করুন।',
+      authErrorUnauthorizedDomain:
+        'এই ডোমেইনটি এখনো Google সাইন-ইনের জন্য অনুমোদিত নয়। Firebase Authentication > Settings > Authorized domains-এ এই হোস্টনেমটি যোগ করুন:',
+      authErrorPopupBlocked:
+        'আপনার ব্রাউজার সাইন-ইন পপ-আপ ব্লক করেছে। পপ-আপ অনুমতি দিন অথবা নতুন ট্যাবে ভল্ট খুলুন।',
+      authErrorPopupClosed:
+        'সাইন-ইন সম্পন্ন হওয়ার আগেই উইন্ডোটি বন্ধ হয়েছে। আবার চেষ্টা করুন অথবা নতুন ট্যাবে ভল্ট খুলুন।',
+      authErrorDisabled:
+        'এই প্রজেক্টের Firebase Authentication-এ Google Sign-In এখনো চালু করা হয়নি।',
       signOut: 'সাইন আউট',
       reconnect: 'পুনরায় যুক্ত করুন',
       refresh: 'রিফ্রেশ করুন',
