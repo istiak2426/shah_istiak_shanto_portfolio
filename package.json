@@ -4,8 +4,10 @@
   "private": true,
   "dependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@google/genai": "^2.4.0",
     "emailjs-com": "^3.2.0",
     "express": "^5.3.0",
+    "firebase": "^9.23.0",
     "groq-sdk": "^0.7.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
@@ -16,7 +18,7 @@
   "scripts": {
     "dev": "npm run build && node server.js",
     "start": "node server.js",
-    "build": "react-scripts --openssl-legacy-provider build",
+    "build": "node -e \"require('fs').copyFileSync('firebase-applet-config.json','src/firebase-applet-config.json')\" && react-scripts --openssl-legacy-provider build",
     "lint": "eslint src",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
