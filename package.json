@@ -2,6 +2,9 @@
   "name": "shah-istiak-shanto-portfolio",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "dependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
     "@google/genai": "^2.4.0",
@@ -18,7 +21,7 @@
   "scripts": {
     "dev": "npm run build && node server.js",
     "start": "node server.js",
-    "build": "node -e \"require('fs').copyFileSync('firebase-applet-config.json','src/firebase-applet-config.json')\" && react-scripts --openssl-legacy-provider build",
+    "build": "node -e \"const fs=require('fs');if(fs.existsSync('firebase-applet-config.json'))fs.copyFileSync('firebase-applet-config.json','src/firebase-applet-config.json')\" && react-scripts --openssl-legacy-provider build",
     "lint": "eslint src",
     "test": "react-scripts test",
     "eject": "react-scripts eject"

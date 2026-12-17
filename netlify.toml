@@ -4,6 +4,31 @@
   functions = "netlify/functions"
 
 [build.environment]
-  # react-scripts 4 needs --openssl-legacy-provider, which requires Node 17+
-  NODE_VERSION = "18"
+  # Node 22 supports @google/genai (>=20.0.0) and react-scripts 4 with --openssl-legacy-provider
+  NODE_VERSION = "22"
+  NETLIFY_USE_YARN = "false"
   CI = "false"
+
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["@google/genai"]
+
+[[redirects]]
+  from = "/api/drive/files"
+  to = "/.netlify/functions/drive-files"
+  status = 200
+
+[[redirects]]
+  from = "/api/verification/analyze"
+  to = "/.netlify/functions/verification-analyze"
+  status = 200
+
+[[redirects]]
+  from = "/api/verification/ask"
+  to = "/.netlify/functions/verification-ask"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
