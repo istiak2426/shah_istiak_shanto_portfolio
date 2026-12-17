@@ -16,6 +16,8 @@ import {
 import { useLanguage } from '../../context/LanguageContext';
 import {
   clearAccessToken,
+  directGoogleDriveSignIn,
+  googleRedirectSignIn,
   googleSignIn,
   initAuth,
   isEmbeddedFrame,
@@ -87,6 +89,7 @@ const VerificationVault = ({ onBack }) => {
   const [isLoggingIn, setIsLoggingIn] = useState(false);
   const [authNotice, setAuthNotice] = useState('');
   const [showOpenNewTab, setShowOpenNewTab] = useState(() => isEmbeddedFrame());
+  const [showDirectFallback, setShowDirectFallback] = useState(false);
 
   const [driveMode, setDriveMode] = useState('verification');
   const [searchQuery, setSearchQuery] = useState('');
@@ -172,6 +175,7 @@ const VerificationVault = ({ onBack }) => {
         setUser(result.user);
         setToken(result.accessToken);
         setNeedsAuth(false);
+        setShowDirectFallback(false);
       }
     } catch (error) {
       console.error('Google Sign-In error:', error);
@@ -182,19 +186,62 @@ const VerificationVault = ({ onBack }) => {
         );
       } else if (code === 'auth/popup-blocked') {
         setShowOpenNewTab(true);
+        setShowDirectFallback(true);
         setAuthNotice(t.vault.authErrorPopupBlocked);
       } else if (
         code === 'auth/popup-closed-by-user' ||
         code === 'auth/cancelled-popup-request'
       ) {
         setShowOpenNewTab(true);
+        setShowDirectFallback(true);
         setAuthNotice(t.vault.authErrorPopupClosed);
       } else if (code === 'auth/operation-not-allowed') {
         setAuthNotice(t.vault.authErrorDisabled);
+      } else if (code === 'auth/internal-error') {
+        setShowOpenNewTab(true);
+        setShowDirectFallback(true);
+        setAuthNotice(t.vault.authErrorInternal);
       } else {
+        setShowDirectFallback(true);
         setAuthNotice(`${t.vault.authError}${code ? ` (${code})` : ''}`);
       }
     } finally {
+      setIsLoggingIn(false);
+    }
+  };
+
+  const handleDirectConnect = async () => {
+    setIsLoggingIn(true);
+    setAuthNotice('');
+    try {
+      const result = await directGoogleDriveSignIn();
+      if (result) {
+        setUser(result.user);
+        setToken(result.accessToken);
+        setNeedsAuth(false);
+        setShowDirectFallback(false);
+      }
+    } catch (error) {
+      console.error('Direct Google Drive sign-in error:', error);
+      const detail = error?.message || error?.code || '';
+      setAuthNotice(
+        detail ? `${t.vault.authError} (${detail})` : t.vault.authError
+      );
+    } finally {
+      setIsLoggingIn(false);
+    }
+  };
+
+  const handleRedirectConnect = async () => {
+    setIsLoggingIn(true);
+    setAuthNotice('');
+    try {
+      await googleRedirectSignIn();
+    } catch (error) {
+      console.error('Redirect sign-in error:', error);
+      setAuthNotice(
+        `${t.vault.authError}${error?.code ? ` (${error.code})` : ''}`
+      );
       setIsLoggingIn(false);
     }
   };
@@ -386,6 +433,26 @@ const VerificationVault = ({ onBack }) => {
 
             <div className="vault__gate-action">
               <GoogleSignInButton onClick={handleLogin} disabled={isLoggingIn} />
+              {showDirectFallback && (
+                <button
+                  type="button"
+                  className="btn btn-primary vault__newtab-btn"
+                  onClick={handleDirectConnect}
+                  disabled={isLoggingIn}
+                >
+                  <span>{t.vault.directConnectBtn}</span>
+                </button>
+              )}
+              {showDirectFallback && !isEmbeddedFrame() && (
+                <button
+                  type="button"
+                  className="btn vault__newtab-btn"
+                  onClick={handleRedirectConnect}
+                  disabled={isLoggingIn}
+                >
+                  <span>{t.vault.redirectConnectBtn}</span>
+                </button>
+              )}
               {showOpenNewTab && (
                 <a
                   href={typeof window !== 'undefined' ? window.location.href : '/vault'}

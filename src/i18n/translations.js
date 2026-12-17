@@ -295,6 +295,10 @@ export const translations = {
         'The Google sign-in window was closed before finishing. Try again, or open the vault in a new tab if it closed automatically.',
       authErrorDisabled:
         'Google Sign-In provider is not enabled yet in Firebase Authentication for this project.',
+      authErrorInternal:
+        'Sign-in hit a browser frame/cookie block (auth/internal-error). Try Direct Google Drive Connect below, or open the vault in a standard browser tab with third-party cookies allowed.',
+      directConnectBtn: 'Direct Google Drive Connect',
+      redirectConnectBtn: 'Use Full-Page Redirect',
       signOut: 'Sign out',
       reconnect: 'Reconnect Google',
       refresh: 'Refresh Drive',
@@ -639,6 +643,10 @@ export const translations = {
         'সাইন-ইন সম্পন্ন হওয়ার আগেই উইন্ডোটি বন্ধ হয়েছে। আবার চেষ্টা করুন অথবা নতুন ট্যাবে ভল্ট খুলুন।',
       authErrorDisabled:
         'এই প্রজেক্টের Firebase Authentication-এ Google Sign-In এখনো চালু করা হয়নি।',
+      authErrorInternal:
+        'ব্রাউজারের ফ্রেম বা কুকি সীমাবদ্ধতার কারণে সাইন-ইন সম্পন্ন হয়নি (auth/internal-error)। নিচের Direct Google Drive Connect চেষ্টা করুন অথবা সাধারণ ব্রাউজার ট্যাবে খুলুন।',
+      directConnectBtn: 'সরাসরি Google Drive যুক্ত করুন',
+      redirectConnectBtn: 'ফুল-পেজ রিডাইরেক্ট ব্যবহার করুন',
       signOut: 'সাইন আউট',
       reconnect: 'পুনরায় যুক্ত করুন',
       refresh: 'রিফ্রেশ করুন',
