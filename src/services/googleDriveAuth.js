@@ -45,9 +45,11 @@ export const preloadGoogleIdentity = () => {
   gisLoadPromise = new Promise((resolve) => {
     const existing = document.querySelector('script[data-gis-client="true"]');
     if (existing) {
-      existing.addEventListener('load', () => resolve(!!window.google?.accounts?.oauth2));
-      existing.addEventListener('error', () => resolve(false));
-      return;
+      if (window.google?.accounts?.oauth2) {
+        resolve(true);
+        return;
+      }
+      existing.remove();
     }
     const script = document.createElement('script');
     script.src = 'https://accounts.google.com/gsi/client';
@@ -55,7 +57,10 @@ export const preloadGoogleIdentity = () => {
     script.defer = true;
     script.dataset.gisClient = 'true';
     script.onload = () => resolve(!!window.google?.accounts?.oauth2);
-    script.onerror = () => resolve(false);
+    script.onerror = () => {
+      gisLoadPromise = null;
+      resolve(false);
+    };
     document.head.appendChild(script);
   });
   return gisLoadPromise;
